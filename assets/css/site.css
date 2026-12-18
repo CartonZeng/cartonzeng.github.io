@@ -743,9 +743,6 @@ ol.pubs .pub-tag {
   color: var(--ink-muted);
   font-style: italic;
 }
-.pub-cites--inline {
-  margin-left: .55rem;
-}
 .pub-length {
   font-size: .8rem;
   color: var(--ink-faint);
