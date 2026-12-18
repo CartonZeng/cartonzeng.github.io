@@ -730,8 +730,23 @@ ol.pubs .pub-tag {
   gap: 1rem 1.5rem;
   flex-wrap: wrap;
 }
-.pub-length {
+.pub-stats {
   margin-left: auto;
+  display: inline-flex;
+  align-items: baseline;
+  gap: .85rem;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.pub-cites {
+  font-size: .8rem;
+  color: var(--ink-muted);
+  font-style: italic;
+}
+.pub-cites--inline {
+  margin-left: .55rem;
+}
+.pub-length {
   font-size: .8rem;
   color: var(--ink-faint);
   white-space: nowrap;
